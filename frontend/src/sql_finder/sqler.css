@@ -1,0 +1,100 @@
+.finder {
+    width: min(1100px, 92vw);
+    margin: 110px auto 80px;
+    background: rgba(255, 255, 255, 0.18);
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    padding: 28px 26px 22px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+}
+
+.finder-header {
+    margin-bottom: 22px;
+}
+
+.finder h1 {
+    color: purple;
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    font-family: cursive;
+    font-weight: 700;
+    margin: 0;
+}
+
+.filters-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(240px, 1fr));
+    gap: 20px 24px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.field-wide {
+    grid-column: 1 / -1;
+}
+
+.field span {
+    color: #1f1f1f;
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    min-height: 46px;
+    border: 1.5px solid rgba(0, 0, 0, 0.28);
+    border-radius: 10px;
+    padding: 10px 12px;
+    background: #fff;
+    font-size: 1rem;
+    color: #1a1a1a;
+}
+
+.field input:focus,
+.field select:focus {
+    outline: none;
+    border-color: #00ffea;
+    box-shadow: 0 0 0 3px rgba(0, 255, 234, 0.18);
+}
+
+.action-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 24px;
+}
+
+.action-row button {
+    background: #000000;
+    color: pink;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 28px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.action-row button:hover {
+    background: #00ffea;
+    color: #454545;
+}
+
+@media (max-width: 720px) {
+    .filters-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field-wide {
+        grid-column: auto;
+    }
+
+    .finder {
+        margin-top: 90px;
+        padding: 20px 16px 18px;
+    }
+}

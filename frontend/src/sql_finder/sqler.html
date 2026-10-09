@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Search</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="sqler.css">
+</head>
+
+<body>
+    <nav>
+        <div class="Brand"><a href="../index.html">Cuìdmo</a></div>
+        <div class="options">
+            <div><a href="../source_page/sources.html" class="nav-button">Sources</a></div>
+            <div><a href="../about/info.html" class="nav-button">About</a></div>
+        </div>
+    </nav>
+
+    <main class="finder">
+        <div class="finder-header">
+            <h1>SQL Explorer</h1>
+        </div>
+
+        <div class="filters-grid">
+            <label class="field">
+                <span>Patient ID / MRN</span>
+                <input type="text" placeholder="Enter MRN">
+            </label>
+
+            <label class="field">
+                <span>Patient name</span>
+                <input type="text" placeholder="Enter patient name">
+            </label>
+
+            <label class="field">
+                <span>Gender / sex</span>
+                <select>
+                    <option value="">Select gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </label>
+
+            <label class="field">
+                <span>Age</span>
+                <input type="number" placeholder="Enter age" min="0">
+            </label>
+
+            <label class="field field-wide">
+                <span>Condition / diagnosis</span>
+                <input type="text" placeholder="Enter condition or diagnosis">
+            </label>
+
+            <label class="field">
+                <span>Admission date</span>
+                <input type="date">
+            </label>
+
+            <label class="field">
+                <span>Report type</span>
+                <select>
+                    <option value="">Select type</option>
+                    <option>Lab report</option>
+                    <option>Discharge summary</option>
+                    <option>Imaging</option>
+                    <option>Consult note</option>
+                </select>
+            </label>
+
+            <label class="field">
+                <span>Report date</span>
+                <input type="date">
+            </label>
+
+            <label class="field">
+                <span>Department / ward</span>
+                <input type="text" placeholder="Enter department or ward">
+            </label>
+
+            <label class="field">
+                <span>Admission status</span>
+                <select>
+                    <option value="">Select status</option>
+                    <option>Admitted</option>
+                    <option>Discharged</option>
+                    <option>Under observation</option>
+                    <option>Transferred</option>
+                </select>
+            </label>
+        </div>
+
+        <div class="action-row">
+            <button type="button">Search</button>
+        </div>
+    </main>
+
+    <footer class="text-center py-3">
+        <p>&copy Cuìdmo 2026</p>
+        <p>All rights Reserved</p>
+    </footer>
+</body>
+
+</html>

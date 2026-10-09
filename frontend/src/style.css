@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: pink;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 48px;
+    z-index: 20;
+    padding: 0 18px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #00ffea;
+}
+
+.Brand {
+    position: relative;
+    left: 0;
+    font-weight: bolder;
+    font-size: 32px;
+    line-height: 1;
+}
+
+.options {
+    font-size: 20px;
+    position: relative;
+    right: 0;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.options a:hover {
+    background: #00ffea;
+    height: 35px;
+    color: #454545;
+    border: 5px dotted purple;
+}
+
+#middle {
+    display: flex;
+    align-items: stretch;
+    min-height: calc(100vh - 48px - 45px);
+    padding: 62px 18px 50px;
+}
+
+#middle .left {
+    width: 48%;
+    padding-right: 18px;
+}
+
+#middle .left h1 {
+    color: purple;
+    font-size: 72px;
+    font-family: cursive;
+    font-weight: bolder;
+    line-height: 1.1;
+}
+
+#middle .left h2 {
+    color: rgb(11, 119, 109);
+    font-size: 42px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    margin-top: 18px;
+}
+
+#middle .left p {
+    color: #454545;
+    font-size: 24px;
+    font-weight: bolder;
+    line-height: 1.5;
+}
+
+#middle .right {
+    width: 52%;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+}
+
+#middle img {
+    width: 100%;
+    height: calc(100vh - 48px - 45px - 112px);
+    object-fit: cover;
+    display: block;
+    border: 5px solid gray;
+}
+
+footer {
+    background-color: #000000;
+    color: pink;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    text-align: center;
+    width: 100%;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 12px;
+}
+
+footer p {
+    margin: 0;
+}
+
