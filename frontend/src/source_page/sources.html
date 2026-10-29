@@ -10,13 +10,19 @@
 </head>
 
 <body>
-    <nav>
-        <div class="Brand"><a href="../index.html">Cuìdmo</a></div>
-        <div class="options">
-            <div><a href="../sql_finder/sqler.html" class="nav-button">SQL Search</a></div>
-            <div><a href="../about/info.html">About</a></div>
-        </div>
-    </nav>
+    <header class="site-header">
+        <nav class="nav-shell" aria-label="Main navigation">
+            <a class="brand" href="../index.html" aria-label="Cuìdmo home">
+                <span class="brand-mark" aria-hidden="true">c</span>
+                <span>Cuìdmo</span>
+            </a>
+            <div class="nav-links">
+                <a href="../sql_finder/sqler.html" class="nav-button">SQL Search</a>
+                <a href="sources.html" class="nav-button">Sources</a>
+                <a href="../about/info.html">About</a>
+            </div>
+        </nav>
+    </header>
     <h1>Sources</h1>
     <div class="tiles">
         <table>
@@ -54,9 +60,12 @@
         </div>
     </div>
 
-    <footer class="text-center py-3">
-        <p>&copy Cuìdmo 2026</p>
-        <p>All rights Reserved</p>
+    <footer class="site-footer">
+        <div class="footer-inner page-width">
+            <a class="footer-brand" href="index.html">Cuìdmo</a>
+            <p>Made to help make sense of patient information.</p>
+            <small>&copy; Cuìdmo 2026. All rights reserved.</small>
+        </div>
     </footer>
 </body>
 

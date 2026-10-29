@@ -1,10 +1,18 @@
-.finder {
+.finder,
+.filters-results {
     width: min(1100px, 92vw);
-    margin: 110px auto 80px;
-    background: rgba(255, 255, 255, 0.18);
-    border: 2px solid rgba(0, 0, 0, 0.2);
+    background: var(--white);
+    border: 2px solid var(--line);
     padding: 28px 26px 22px;
-    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 10px 26px rgb(24 96 73 / 8%);
+}
+
+.finder {
+    margin: 110px auto 24px;
+}
+
+.filters-results {
+    margin: 0 auto 80px;
 }
 
 .finder-header {
@@ -12,9 +20,9 @@
 }
 
 .finder h1 {
-    color: purple;
+    color: var(--green-deep);
     font-size: clamp(2.2rem, 4vw, 3.5rem);
-    font-family: cursive;
+    font-family: sans-serif;
     font-weight: 700;
     margin: 0;
 }
@@ -37,28 +45,29 @@
 }
 
 .field span {
-    color: #1f1f1f;
+    color: var(--ink);
     font-size: 1.05rem;
     font-weight: 700;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 .field input,
 .field select {
     width: 100%;
     min-height: 46px;
-    border: 1.5px solid rgba(0, 0, 0, 0.28);
+    border: 1.5px solid var(--line);
     border-radius: 10px;
     padding: 10px 12px;
-    background: #fff;
+    background: var(--white);
     font-size: 1rem;
-    color: #1a1a1a;
+    color: var(--ink);
 }
 
 .field input:focus,
 .field select:focus {
     outline: none;
-    border-color: #00ffea;
-    box-shadow: 0 0 0 3px rgba(0, 255, 234, 0.18);
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgb(74 148 62 / 16%);
 }
 
 .action-row {
@@ -68,8 +77,8 @@
 }
 
 .action-row button {
-    background: #000000;
-    color: pink;
+    background: var(--green-deep);
+    color: var(--white);
     border: none;
     border-radius: 10px;
     padding: 12px 28px;
@@ -80,8 +89,10 @@
 }
 
 .action-row button:hover {
-    background: #00ffea;
-    color: #454545;
+    background: var(--green-deep);
+    color: var(--white);
+    outline: 2px solid var(--orange);
+    outline-offset: 2px;
 }
 
 @media (max-width: 720px) {
@@ -93,8 +104,12 @@
         grid-column: auto;
     }
 
+    .finder,
+    .filters-results {
+        padding: 20px 16px 18px;
+    }
+
     .finder {
         margin-top: 90px;
-        padding: 20px 16px 18px;
     }
 }
