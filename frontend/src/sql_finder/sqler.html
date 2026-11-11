@@ -32,17 +32,17 @@
         <div class="filters-grid">
             <label class="field">
                 <span>Patient ID / MRN</span>
-                <input type="text" placeholder="Enter MRN">
+                <input type="text" placeholder="Enter MRN" id="mrn">
             </label>
 
             <label class="field">
                 <span>Patient name</span>
-                <input type="text" placeholder="Enter patient name">
+                <input type="text" placeholder="Enter patient name" id="pname">
             </label>
 
             <label class="field">
                 <span>Gender / sex</span>
-                <select>
+                <select id="gender">
                     <option value="">Select gender</option>
                     <option>Male</option>
                     <option>Female</option>
@@ -52,7 +52,7 @@
 
             <label class="field">
                 <span>Age</span>
-                <input type="number" placeholder="Enter age" min="0">
+                <input type="number" placeholder="Enter age" min="0" id="age">
             </label>
 
             <label class="field field-wide">
@@ -99,12 +99,13 @@
         </div>
 
         <div class="action-row">
-            <button type="button">Search</button>
+            <button type="button" id="button">Search</button>
         </div>
     </main>
-    <div class="filters-results">
+    <div class="filters-results" id="results">
         Here are the results!
     </div>
+    <img src="../../Media/bot.png" alt="bot" id="bot">
     <footer class="site-footer">
         <div class="footer-inner page-width">
             <a class="footer-brand" href="index.html">Cuìdmo</a>
@@ -113,5 +114,5 @@
         </div>
     </footer>
 </body>
-
+<script src="practice.js"></script>
 </html>
