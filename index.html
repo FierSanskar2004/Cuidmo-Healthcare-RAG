@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cuìdmo</title>
+    <script>
+      // Restore routes redirected from public/404.html on GitHub Pages.
+      (function () {
+        const base = '/Cuidmo-Healthcare-RAG/'
+        const params = new URLSearchParams(window.location.search)
+        const route = params.get('route')
+        if (!route) return
+        params.delete('route')
+        const normalizedRoute = route.startsWith('/') ? route : '/' + route
+        const query = params.toString()
+        window.history.replaceState(
+          null,
+          '',
+          base.replace(/\/$/, '') + normalizedRoute + (query ? '?' + query : ''),
+        )
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

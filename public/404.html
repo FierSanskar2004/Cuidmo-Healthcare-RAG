@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cuìdmo</title>
+    <script>
+      // GitHub Pages has no SPA history fallback; send deep links through the
+      // app shell and let index.html restore the route before React mounts.
+      (function () {
+        const base = '/Cuidmo-Healthcare-RAG/'
+        const path = window.location.pathname
+        const route = path.startsWith(base)
+          ? path.slice(base.length)
+          : path.replace(/^\/+/, '')
+        window.location.replace(base + '?route=' + encodeURIComponent('/' + route))
+      })()
+    </script>
+  </head>
+  <body></body>
+</html>
