@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules
+dist
+dist-ssr
+
+# Local environment files
+.env*
+!.env.example
+*.local
+
+# Tool caches and generated reports
+.vite
+.npm
+.pnpm-store
+coverage
+.nyc_output
+.eslintcache
+.oxlint-cache
+*.tsbuildinfo
+playwright-report
+test-results
+
+# Editor files
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
