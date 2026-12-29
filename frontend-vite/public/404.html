@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cuìdmo</title>
+    <script>
+      // GitHub Pages has no SPA history fallback; send deep links through the
+      // app shell and let index.html restore the route before React mounts.
+      (function () {
+        const segments = window.location.pathname.split('/').filter(Boolean)
+        const appRoutes = new Set(['sql', 'sources', 'chat', 'about'])
+        const hasRepositoryPrefix =
+          segments.length > 1 || (segments.length === 1 && !appRoutes.has(segments[0]))
+        const baseSegments = hasRepositoryPrefix ? segments.slice(0, 1) : []
+        const routeSegments = hasRepositoryPrefix ? segments.slice(1) : segments
+        const base = baseSegments.length ? `/${baseSegments.join('/')}/` : '/'
+        const route = '/' + routeSegments.join('/')
+        window.location.replace(base + '?route=' + encodeURIComponent(route))
+      })()
+    </script>
+  </head>
+  <body></body>
+</html>
